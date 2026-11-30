@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:journey/src/widgets/drawer/drawer_root.dart';
 import 'package:journey/src/rust/frb_generated.dart';
 import 'package:material_ui/material_ui.dart';

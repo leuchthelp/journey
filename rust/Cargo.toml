@@ -1,12 +1,12 @@
 [package]
-name = "journey"
+name = "rust_lib_journey"
 version = "0.1.0"
 description = "a new way to experience music"
 authors = ["leuchthelp"]
 edition = "2024"
 
 [lib]
-crate-type = ["staticlib", "cdylib"]
+crate-type = ["cdylib", "staticlib"]
 
 [workspace]
 resolver = "3"
@@ -25,7 +25,6 @@ flutter_rust_bridge = { version = "2.14.0-beta.2", features = [
   "uuid",
   "serde_json",
 ] }
-
 serial_test = "4"
 tracing-test = "0.2.6"
 anyhow = "1"
@@ -44,7 +43,6 @@ sea-query = "1"
 dyn-clone = "1"
 kameo = "0.22"
 reqwest = "0.13"
-
 test-log = { version = "0.2", features = ["trace"] }
 url = { version = "2", features = ["serde"] }
 uuid = { version = "1", features = ["serde", "v7", "zerocopy"] }
@@ -52,7 +50,7 @@ serde = { version = "1", features = ["derive"] }
 tokio = { version = "1", features = ["full"] }
 tokio-util = { version = "0.7", features = ["full"] }
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-jiff = { version = "0.2", features = ["serde"] }
+jiff = { version = "1", features = ["serde"] }
 sea-orm = { version = "2", features = [
   "sqlx-sqlite",
   "runtime-tokio",
